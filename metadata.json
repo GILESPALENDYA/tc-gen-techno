@@ -1,0 +1,7 @@
+{
+  "name": "Test Case Generator Techno",
+  "description": "An AI-powered application that automatically generates manual test scenarios and test cases from a user interface screenshot. It analyzes UI elements, functionality, button interactions, and input fields to produce comprehensive test plans.",
+  "requestFramePermissions": [
+    "display-capture"
+  ]
+}
